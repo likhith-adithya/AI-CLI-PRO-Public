@@ -47,15 +47,26 @@
 
 ---
 
-## ⚡️ Core Capabilities
+## Install AI CLI PRO
 
-## Quick Start
----
+[Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=likhith-adithya.ai-cli-pro) or run this command in a terminal.
 
-
-```bash
+```sh
 code --install-extension likhith-adithya.ai-cli-pro
 ```
+
+If your terminal cannot find `code`, use the Marketplace link above. On macOS, open the VS Code Command Palette and run **Shell Command: Install 'code' command in PATH**.
+
+### Install with npm
+
+Requires Node.js 18 or later and a working `code --version` command. [Download the npm installer](downloads/ai-cli-pro-0.0.87.tgz) and run these commands in your download folder.
+
+```sh
+npm install -g ./ai-cli-pro-0.0.87.tgz
+ai-cli-pro
+```
+
+For a one-time installation, run `npx ./ai-cli-pro-0.0.87.tgz` in the same folder. The installer asks VS Code to fetch the latest extension from the Marketplace.
 
 ---
 
